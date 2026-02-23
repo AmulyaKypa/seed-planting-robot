@@ -1,0 +1,11 @@
+/* DailyLog styles */
+.dailylog-screen{padding:0.75rem}
+.dailylog-screen table{width:100%;border-collapse:collapse;background:var(--card);border-radius:10px;overflow:hidden}
+.dailylog-screen th, .dailylog-screen td{padding:0.75rem;font-size:1rem}
+.dailylog-screen tr{border-bottom:1px solid #eef6ee}
+
+@media(max-width:600px){
+	.dailylog-screen table, .dailylog-screen thead, .dailylog-screen tbody, .dailylog-screen th, .dailylog-screen td, .dailylog-screen tr{display:block}
+	.dailylog-screen th{display:none}
+	.dailylog-screen td{border-bottom:1px solid #f3fbf3}
+}

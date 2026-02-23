@@ -1,0 +1,8 @@
+/* YieldAnalysis styles */
+.yield-screen{padding:0.75rem}
+.yield-screen .mock-yield{font-size:1.5rem;font-weight:800;color:var(--accent)}
+.yield-screen .recommend{background:linear-gradient(90deg,#fffaf0,#fff2e6);padding:1rem;border-radius:10px}
+
+@media(max-width:600px){
+	.yield-screen .recommend{padding:0.75rem}
+}

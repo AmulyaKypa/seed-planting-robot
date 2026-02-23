@@ -1,0 +1,8 @@
+.robot-controls{display:block}
+.robot-controls .controls-row .btn{min-width:110px}
+.robot-controls .controls-row .btn.secondary{min-width:110px}
+
+@media (max-width: 640px){
+  .robot-controls .controls-row{flex-direction:column}
+  .robot-controls .controls-row .btn{width:100%}
+}

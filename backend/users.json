@@ -1,0 +1,10 @@
+{
+  "farmer": {
+    "salt": "1e8889e1cc0f481880699a62313b158e",
+    "password": "b972c5d4424a1dc2bd4af52fd3bfa15ea48b0ba634ac1b77b24057cd3a3ee8f9"
+  },
+  "kyky": {
+    "salt": "2b505ebbb8d243f08e55aafcebb71573",
+    "password": "9e77fd976edda363db23e6fd4b85fc0766eb97d4437ca2043d7acc28f9a06cb2"
+  }
+}

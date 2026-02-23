@@ -1,0 +1,5 @@
+.auth-screen{min-height:100vh;display:flex;align-items:center;justify-content:center;background:linear-gradient(180deg,#f9fff9,transparent)}
+.auth-screen .card{max-width:520px;text-align:center}
+.auth-screen input{font-size:1.05rem;padding:0.9rem;border-radius:10px;border:1px solid #e6f3ea}
+.auth-screen .btn{width:100%}
+.auth-screen .toggle{background:transparent;border:none;color:var(--accent);text-decoration:underline;cursor:pointer}

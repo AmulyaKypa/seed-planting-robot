@@ -1,0 +1,14 @@
+/* Navbar styles */
+.app-navbar{background:linear-gradient(90deg,var(--accent),#3e8e4b);color:white;padding:0.75rem 1rem}
+.app-navbar .container{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.app-navbar h1{font-size:1.25rem;display:flex;align-items:center;gap:0.5rem}
+.app-navbar .brand-icon{width:48px;height:48px;border-radius:10px;display:inline-flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.12);font-size:1.5rem}
+.app-navbar .nav-actions{display:flex;gap:0.5rem;align-items:center}
+.app-navbar .nav-btn{background:transparent;color:white;border-radius:10px;padding:0.6rem 0.9rem;font-weight:700;font-size:1rem;border:1px solid transparent}
+.app-navbar .nav-btn.active{background:rgba(255,255,255,0.09)}
+.app-navbar .logout{background:#e05252;padding:0.55rem 0.9rem;border-radius:10px;color:white;font-weight:700}
+
+@media (max-width:720px){
+	.app-navbar .nav-actions{flex-wrap:wrap}
+	.app-navbar h1{font-size:1rem}
+}

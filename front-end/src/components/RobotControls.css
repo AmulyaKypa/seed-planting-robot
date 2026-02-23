@@ -1,0 +1,11 @@
+/* RobotControls styles */
+.robot-controls{background:var(--card);padding:0.75rem;border-radius:12px;box-shadow:0 6px 18px rgba(17,24,17,0.04)}
+.robot-controls h3{font-weight:800;color:var(--accent);font-size:1.05rem}
+.robot-controls .controls-row{display:flex;gap:0.5rem}
+.robot-controls .btn{flex:1;padding:0.75rem;border-radius:10px;font-weight:800}
+.robot-controls .btn.secondary{background:#f3fff3;color:var(--accent);border:1px solid #dff3df}
+
+@media(max-width:640px){
+	.robot-controls .controls-row{flex-direction:column}
+}
+

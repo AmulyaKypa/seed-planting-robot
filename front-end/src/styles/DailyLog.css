@@ -1,0 +1,4 @@
+.dailylog-screen{padding:0.5rem}
+.dailylog-screen table{width:100%;border-collapse:collapse}
+.dailylog-screen th, .dailylog-screen td{padding:0.6rem;font-size:1rem}
+.dailylog-screen tr{border-bottom:1px solid #eef6ee}

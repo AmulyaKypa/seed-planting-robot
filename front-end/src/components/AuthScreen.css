@@ -1,0 +1,16 @@
+/* AuthScreen styles — light green / white theme, large readable inputs */
+.auth-screen .card{
+	background: var(--card);
+	border-radius: 14px;
+	padding: 2rem;
+	box-shadow: 0 8px 30px rgba(17,24,17,0.06);
+}
+.auth-screen h2{font-size:2rem;color:var(--accent);margin-bottom:0.75rem}
+.auth-screen input{width:100%;padding:0.9rem;border-radius:10px;border:1px solid #e6f3ea;background:#fbfff9;font-size:1.05rem}
+.auth-screen button{margin-top:0.75rem}
+.auth-screen .toggle{background:transparent;border:none;color:var(--accent);font-weight:700}
+
+@media (max-width:600px){
+	.auth-screen .card{padding:1rem;border-radius:12px}
+	.auth-screen h2{font-size:1.5rem}
+}
